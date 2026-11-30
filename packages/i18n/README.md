@@ -26,6 +26,16 @@ export const { useRegle: useRegleI18n } = defineRegleConfig({
 })
 ```
 
+## Locales
+
+### JS/TS
+
+https://github.com/asip/regle-rules/tree/main/packages/i18n/src/locales
+
+# JSON
+
+https://github.com/asip/regle-rules/tree/main/packages/i18n/src/locales/json
+
 ## App that use Regle rules I18n for Vue I18n
 
 <https://github.com/asip/easel-legacy>
