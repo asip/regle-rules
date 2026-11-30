@@ -32,7 +32,7 @@ export const { useRegle: useRegleI18n } = defineRegleConfig({
 
 https://github.com/asip/regle-rules/tree/main/packages/i18n/src/locales
 
-# JSON
+### JSON
 
 https://github.com/asip/regle-rules/tree/main/packages/i18n/src/locales/json
 
