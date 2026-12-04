@@ -25,6 +25,7 @@ export const { useRegle: useRegleI18n } = defineRegleConfig({
   },
 })
 ```
+Replace useRegle with useRegleI18n.
 
 ## Locales
 
