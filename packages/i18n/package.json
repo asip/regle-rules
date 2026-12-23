@@ -32,8 +32,8 @@
     "fmt:check": "oxfmt --check"
   },
   "dependencies": {
-    "@regle/core": "^1.30.2",
-    "@regle/rules": "^1.30.2",
+    "@regle/core": "^1.31.0",
+    "@regle/rules": "^1.31.0",
     "vue-i18n": "^11.5.3"
   },
   "devDependencies": {

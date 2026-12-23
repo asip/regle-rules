@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@regle/core':
-        specifier: ^1.30.2
-        version: 1.30.2(vue@3.5.46(typescript@6.0.3))
+        specifier: ^1.31.0
+        version: 1.31.0(vue@3.5.46(typescript@6.0.3))
       '@regle/rules':
-        specifier: ^1.30.2
-        version: 1.30.2(vue@3.5.46(typescript@6.0.3))
+        specifier: ^1.31.0
+        version: 1.31.0(vue@3.5.46(typescript@6.0.3))
       vue-i18n:
         specifier: ^11.5.3
         version: 11.5.3(vue@3.5.46(typescript@6.0.3))
@@ -443,8 +443,8 @@ packages:
   '@quansync/fs@1.1.0':
     resolution: {integrity: sha512-qAPG/t3HqML1TlN7sY/pTbEjzFVAKsMjNNMGheyDosro+kT4iw2KCUoHcVdmliwWjorm4elZbgNQyU2eD97eDg==}
 
-  '@regle/core@1.30.2':
-    resolution: {integrity: sha512-/z0byX7WTFE9prkhGdqJijGwwuJlqphBdtByrzYq272dF4ktBauAbZ3rV7Bpg4v4TlWVW/jeBBfcAXpD47vq9w==}
+  '@regle/core@1.31.0':
+    resolution: {integrity: sha512-7IIHpTx2ZeE/BWHlLDD64S0XMLumoh0vgua92tT8B9gg+KkKj+iDbqpBLY70AqCt6WgW9Cgi8Zteno26OWjKJg==}
     peerDependencies:
       pinia: '>=2.2.5'
       vue: '>=3.5.0'
@@ -452,8 +452,8 @@ packages:
       pinia:
         optional: true
 
-  '@regle/rules@1.30.2':
-    resolution: {integrity: sha512-2zwjHvg+252oY/TrnOcElhfpJ9gW1mfVNFxYKm+XFsgbA1tAvwZc3D5/t4AvId7PwX2w3+V2AZ/yj5iLS8TRXQ==}
+  '@regle/rules@1.31.0':
+    resolution: {integrity: sha512-FTRxUQIsrzih0vDliiU2tgUIpr/1JcuASZOqu6a3zJKhR4TTNGRv7DxonzI/bwAfGWAqFSH7S5gkVmEo8VP6zw==}
 
   '@rolldown/binding-android-arm-eabi@1.2.19':
     resolution: {integrity: sha512-e+Ebe0WT+9tbXmNKPIiC8YrWAHYwug3m6i4p3rZGGulfZri1jtI4HslT+OZnFf/OIHowWF71DTlHwXBP2SiA7A==}
@@ -1387,9 +1387,9 @@ packages:
     resolution: {integrity: sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==}
     engines: {node: '>= 0.8.0'}
 
-  type-fest@5.10.0:
-    resolution: {integrity: sha512-NoSdpq/WEiAg5sjmBkmV/hfxv6HJH4NqPNrqjtSO5CwRmpsDfaf4begxW34KdJykH/l1yHtwBWQkCRdoXO8mPA==}
-    engines: {node: '>=20'}
+  type-fest@6.0.3:
+    resolution: {integrity: sha512-MOJXegkac3h+sWdVb6VY/ACclsa71z3BprNpedGV8ljIzYCo+LRWgyIkWhidKNoiNJOb6kUds1pNCyzQ2p6hJQ==}
+    engines: {node: '>=22'}
 
   typescript-eslint@8.77.0:
     resolution: {integrity: sha512-OgpdWVYhYBTY3CTyfe6Wluttp/IMRrwh3SYrn8LUVhBxOfIK/1Jcdu000NXJnEhamyzYF8qCu20VOhXAiEXhng==}
@@ -1812,17 +1812,17 @@ snapshots:
     dependencies:
       quansync: 1.0.0
 
-  '@regle/core@1.30.2(vue@3.5.46(typescript@6.0.3))':
+  '@regle/core@1.31.0(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@standard-schema/spec': 1.1.0
       '@vue/devtools-api': 8.2.1
-      type-fest: 5.10.0
+      type-fest: 6.0.3
       vue: 3.5.46(typescript@6.0.3)
 
-  '@regle/rules@1.30.2(vue@3.5.46(typescript@6.0.3))':
+  '@regle/rules@1.31.0(vue@3.5.46(typescript@6.0.3))':
     dependencies:
-      '@regle/core': 1.30.2(vue@3.5.46(typescript@6.0.3))
-      type-fest: 5.10.0
+      '@regle/core': 1.31.0(vue@3.5.46(typescript@6.0.3))
+      type-fest: 6.0.3
     transitivePeerDependencies:
       - pinia
       - vue
@@ -2666,7 +2666,7 @@ snapshots:
     dependencies:
       prelude-ls: 1.2.1
 
-  type-fest@5.10.0:
+  type-fest@6.0.3:
     dependencies:
       tagged-tag: 1.0.0
 
