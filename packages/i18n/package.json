@@ -34,7 +34,7 @@
   "dependencies": {
     "@regle/core": "^1.31.0",
     "@regle/rules": "^1.31.0",
-    "vue-i18n": "^11.6.0"
+    "vue-i18n": "^11.7.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
